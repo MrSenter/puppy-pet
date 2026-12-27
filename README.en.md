@@ -26,9 +26,9 @@ Nothing to install, just play in your browser. Voice and settings are in the app
 
 ## Download
 
-<a href="https://github.com/MrSenter/puppy-pet/releases/download/v8/Puppy-8.dmg"><img src="images/download-en.png" width="300" alt="Download Little Dachshund"></a>
+<a href="https://github.com/MrSenter/puppy-pet/releases/download/v9/Puppy-9.dmg"><img src="images/download-en.png" width="300" alt="Download Little Dachshund"></a>
 
-Version 8 · 7.8 MB · for Macs with an M chip, macOS 15 or later
+Version 9 · 7.9 MB · for Macs with an M chip, macOS 15 or later
 
 </div>
 
