@@ -1,0 +1,119 @@
+{
+ "Idle": {
+  "seconds": 8.0,
+  "loop": true,
+  "speed": 0.0
+ },
+ "Wag": {
+  "seconds": 2.0,
+  "loop": true,
+  "speed": 0.0
+ },
+ "Walk": {
+  "seconds": 0.8,
+  "loop": true,
+  "speed": 0.176
+ },
+ "Tilt": {
+  "seconds": 3.0,
+  "loop": true,
+  "speed": 0.0
+ },
+ "Sniff": {
+  "seconds": 3.2,
+  "loop": true,
+  "speed": 0.0
+ },
+ "Shake": {
+  "seconds": 2.2,
+  "loop": true,
+  "speed": 0.0
+ },
+ "PlayBow": {
+  "seconds": 3.0,
+  "loop": true,
+  "speed": 0.0
+ },
+ "Hop": {
+  "seconds": 1.7,
+  "loop": true,
+  "speed": 0.0
+ },
+ "Run": {
+  "seconds": 0.44,
+  "loop": true,
+  "speed": 0.703
+ },
+ "Sit": {
+  "seconds": 5.0,
+  "loop": true,
+  "speed": 0.0
+ },
+ "SitStay": {
+  "seconds": 8.0,
+  "loop": true,
+  "speed": 0.0
+ },
+ "Pet": {
+  "seconds": 2.8,
+  "loop": true,
+  "speed": 0.0
+ },
+ "Spin": {
+  "seconds": 5.0,
+  "loop": true,
+  "speed": 0.0
+ },
+ "TurnL": {
+  "seconds": 0.3333333333333333,
+  "loop": true,
+  "speed": 0.0,
+  "turn": 150.0
+ },
+ "TurnR": {
+  "seconds": 0.3333333333333333,
+  "loop": true,
+  "speed": 0.0,
+  "turn": 150.0
+ },
+ "LieDown": {
+  "seconds": 2.0,
+  "loop": false,
+  "speed": 0.0
+ },
+ "LieStay": {
+  "seconds": 8.0,
+  "loop": true,
+  "speed": 0.0
+ },
+ "Sleep": {
+  "seconds": 6.0,
+  "loop": true,
+  "speed": 0.0
+ },
+ "WakeUp": {
+  "seconds": 3.6,
+  "loop": false,
+  "speed": 0.0
+ },
+ "Bark": {
+  "seconds": 2.4,
+  "loop": true,
+  "speed": 0.0
+ },
+ "Yawn": {
+  "seconds": 3.2,
+  "loop": true,
+  "speed": 0.0
+ },
+ "Brush": {
+  "seconds": 15.0,
+  "loop": false,
+  "speed": 0.0
+ },
+ "Sad": {
+  "seconds": 5.6,
+  "loop": true,
+  "speed": 0.0
+ }
+}
