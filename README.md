@@ -1,33 +1,43 @@
+<div align="center">
+
+<img src="images/hero.jpg" width="700" alt="一只棕色的腊肠小狗">
+
 # 腊肠小狗
 
-住在 Mac 桌面上的 3D 腊肠狗。它会自己睡觉、散步、追尾巴，也能陪你玩、帮你记待办、叫你起床。
+**住在 Mac 桌面上的 3D 小狗。**<br>
+它会自己睡觉、散步、追尾巴，陪你玩，帮你记待办，到点叫你起床。
 
-**[下载最新版](https://github.com/MrSenter/puppy-pet/releases/latest)**
+<table>
+<tr>
+<td align="center"><img src="images/car.jpg" width="330" alt="小狗开着粉色跑车"><br>玩具扔远了，有时会开车去捡</td>
+<td align="center"><img src="images/coffee.jpg" width="330" alt="小狗站着喝咖啡"><br>给它冲杯咖啡，它站起来喝</td>
+</tr>
+<tr>
+<td align="center"><img src="images/steak.jpg" width="330" alt="小狗坐在餐桌边吃牛排"><br>吃牛排要坐好，用刀叉</td>
+<td align="center"><img src="images/wash.jpg" width="330" alt="用水管给小狗冲澡"><br>脏了就拿水管给它冲个澡</td>
+</tr>
+</table>
 
-## 需要什么
+## 下载
 
-- M 芯片的 Mac（Intel 的不行）
-- macOS 15 或更新；用语音记待办要 macOS 26
+<a href="https://github.com/MrSenter/puppy-pet/releases/download/v7/Puppy-7.dmg"><img src="images/download.png" width="300" alt="下载腊肠小狗"></a>
+
+第 7 版 · 7.8 MB · 需要 M 芯片的 Mac，macOS 15 或更新
+
+</div>
 
 ## 安装
 
-1. 在下载页点 `.dmg` 文件，下载后打开。
-2. 把“腊肠小狗”拖到旁边的“应用程序”文件夹。
-3. 到“应用程序”里双击打开它。
-4. 第一次打开，Mac 会说无法验证开发者，因为这个 App 没有做苹果公证。先点“完成”，再打开：系统设置 → 隐私与安全性 → 往下拉 → 点“仍要打开”。
+1. 打开下载的文件，把“腊肠小狗”拖到旁边的“应用程序”文件夹，再到“应用程序”里双击打开。
+2. 第一次打开，Mac 会拦一下，因为这个 App 没有做苹果公证。先点“完成”，再去：系统设置 → 隐私与安全性 → 往下拉 → 点“仍要打开”。只需要做一次。
 
-## 怎么玩
+装好以后，点它是摸摸头，按住能抱走，点右键还有更多。
 
-- 点它：摸摸头，还会弹出玩具、吃的、水管、待办和闹钟
-- 按住拖动：抱到别处
-- 在它身上点右键，或点屏幕右上角的小爪子：叫它过来、改大小、先藏起来、退出
+<details>
+<summary>更新、麦克风和隐私</summary>
 
-## 联网和隐私
+- 有新版它会告诉你，换不换由你决定：点屏幕右上角的小爪子 → “更新到第几版”。想省事，可以在设置里打开“有新版自动更新”。第 6 版和更早的版本会先自动升级一次，之后才由你决定。
+- 麦克风只在你点了麦克风，或用了说话快捷键、菜单以后才开。声音在本机转成文字，不保存、不上传。用语音要 macOS 26。
+- 这里只提供安装包，不提供源码。App 用到了 [three.js](https://github.com/mrdoob/three.js) 和 [meshoptimizer](https://github.com/zeux/meshoptimizer)，两者都是 MIT 许可证。
 
-- 它会定时联网（GitHub）看有没有新版，有就告诉你，换不换由你决定：点屏幕右上角的小爪子 → “更新到第几版”。想省事，可以在设置里打开“有新版自动更新”。
-- 2026 年 12 月 27 日以前装的第 6 版和更早的版本，会先从 Google 网盘自动升级一次，之后才由你决定。
-- 麦克风只在你点了麦克风，或用了说话快捷键、菜单以后才开；声音在本机转成文字，不保存、不上传。
-
-## 说明
-
-这里只提供安装包，不提供源码。App 用到了 [three.js](https://github.com/mrdoob/three.js) 和 [meshoptimizer](https://github.com/zeux/meshoptimizer)，两者都是 MIT 许可证。
+</details>
