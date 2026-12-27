@@ -1,5 +1,7 @@
 <div align="center">
 
+中文 · [English](README.en.md)
+
 <img src="images/hero.jpg" width="700" alt="一只棕色的腊肠小狗">
 
 # 腊肠小狗
