@@ -26,9 +26,9 @@
 
 ## 下载
 
-<a href="https://github.com/MrSenter/puppy-pet/releases/download/v8/Puppy-8.dmg"><img src="images/download.png" width="300" alt="下载腊肠小狗"></a>
+<a href="https://github.com/MrSenter/puppy-pet/releases/download/v9/Puppy-9.dmg"><img src="images/download.png" width="300" alt="下载腊肠小狗"></a>
 
-第 8 版 · 7.8 MB · 需要 M 芯片的 Mac，macOS 15 或更新
+第 9 版 · 7.9 MB · 需要 M 芯片的 Mac，macOS 15 或更新
 
 </div>
 
